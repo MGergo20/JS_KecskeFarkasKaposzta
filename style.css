@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+  text-align: center;
+  font-size: 20px;
+}
+main {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  border: 1px solid grey;
+  padding: 20px;
+  margin: auto;
+}
+header {
+  background-color: rgb(107, 194, 194);
+  padding: 20px;
+  flex: 0 0 100%;
+  margin-bottom: 10px;
+  border: 1px solid grey;
+}
+article {
+  background-image: url(kepek/csonak.png);
+  padding: 20px;
+  background-repeat: no-repeat;
+  flex: 0 0 60%;
+  background-color: rgb(84, 201, 255);
+  border: 1px solid grey;
+}
+footer {
+  background-color: rgb(84, 201, 255);
+  flex: 0 0 100%;
+  border: 1px solid grey;
+  
+}
+
+#bal {
+  color: white;
+  flex: 0 0 20%;
+  border: 1px solid grey;
+}
+#jobb {
+  color: white;
+  flex: 0 0 20%;
+  border: 1px solid grey;
+  
+}
+
+img {
+  width: 125px;
+}
+.szegely {
+  border: 1px solid red;
+}
+
+.kiemel {
+  border: 2px solid red;
+  cursor: grab;
+}
